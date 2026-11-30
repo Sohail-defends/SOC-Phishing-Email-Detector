@@ -214,3 +214,13 @@ Engineered by Sohail Khan
 Cybersecurity | SOC Analyst | Blue Team
 
 Built as a practical learning project, one detection rule at a time.
+
+
+# Screenshots
+![Phishing Detector Screenshot 1](Screenshot%20(1921)%20-%20Copy.png)
+
+![Phishing Detector Screenshot 2](Screenshot%20(191).png)
+
+![Phishing Detector Screenshot 3](Screenshot%20(192).png)
+
+![Phishing Detector Screenshot 4](Screenshot%20(193).png)
