@@ -1,0 +1,44 @@
+{
+    "phishing_keywords": [
+        "urgent",
+        "verify",
+        "password",
+        "expired",
+        "suspended",
+        "action required",
+        "winner",
+        "click here",
+        "login",
+        "banking",
+        "invoice",
+        "payment failed",
+        "mfa",
+        "2fa",
+        "security alert",
+        "abs"
+    ],
+    "safe_keywords": [
+        "unsubscribe",
+        "newsletter",
+        "official support",
+        "account summary",
+        "receipt",
+        "confirmation",
+        "privacy policy"
+    ],
+    "suspicious_domains": [
+        "tempmail.com",
+        "10minutemail.com",
+        "xyz.ru",
+        "abc.cn",
+        "bit.ly",
+        "tinyurl.com"
+    ],
+    "trusted_domains": [
+        "youtube.com",
+        "google.com",
+        "microsoft.com",
+        "amazon.com",
+        "apple.com"
+    ]
+}
