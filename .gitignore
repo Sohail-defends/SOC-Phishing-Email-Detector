@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local scan history
+scan_history.json
+
+# Environment files
+.env
+
+# Build files
+build/
+*.spec
+
+# Operating system files
+.DS_Store
+Thumbs.db
